@@ -1,0 +1,51 @@
+= Settings 
+
+. Open the settings (CTRL+SHIFT+P and enter "User Settings" or go through the menu)
+. Search for journal 
+
+== Default settings
+[source,json]
+----
+// (Mandatatory) The base directory for your notes. 
+  "journal.base": "",
+
+  // The default extension of your notes. 
+  "journal.ext": ".md",
+
+  // The template string for your daily journal pages. 
+  "journal.tpl-page": "# {content}\n\n",
+
+  // The template string for your notes. 
+  "journal.tpl-note": "# {content}\n\n",
+
+  // The template string for new memos (new lines). 
+  "journal.tpl-memo": "- MEMO: {content}",
+
+  // Where to place new memos. (Default is empty, which means after the header)
+  "journal.tpl-memo-after": "",
+
+  // The template string for new tasks. 
+  "journal.tpl-task": "- [ ] TASK: {content}",
+
+  // Where to place the tasks. (Default is empty, which means after the header)
+  "journal.tpl-task-after": "",
+
+  // Template for the link to notes
+  "journal.tpl-files": "- NOTE: [{label}]({link})",
+
+  // Where to place the file links to notes and more. (Default is empty, which means after the header)
+  "journal.tpl-files-after": "",
+
+  // The locale to use (required for the date format). 
+  "journal.locale": "",
+
+  // If enabled, the features in development will be activated (other features might be broken!!) 
+  "journal.dev": "false",
+----
+
+
+You have to set the base folder for notes folder structure before you start. Open your settings, search for 'journal' and copy the journal.base line into your personal settings. Adjust the value, for example: "journal.base": "C:/Users/FooBar/Documents/Journal" (use forward slash!)
+
+The default file format is Markdown (using md as extension), which is natively supported by Visual Studio Code. I use Asciidoc for my notes (with .adoc as extension), in this case you should also install an Asciidoc Syntax extension.
+
+== My Setting
