@@ -6,7 +6,7 @@
 == Default settings
 [source,json]
 ----
-// (Mandatatory) The base directory for your notes. 
+  // (Mandatatory) The base directory for your notes. 
   "journal.base": "",
 
   // The default extension of your notes. 
@@ -48,4 +48,15 @@ You have to set the base folder for notes folder structure before you start. Ope
 
 The default file format is Markdown (using md as extension), which is natively supported by Visual Studio Code. I use Asciidoc for my notes (with .adoc as extension), in this case you should also install an Asciidoc Syntax extension.
 
-== My Setting
+== Example: My Settings
+[source,json]
+----
+"journal.base": "C:/Users/pajoma/Synced/Journal",
+"journal.locale": "de-DE",
+"journal.tpl-page": "# {content}\n\n*Tasks*\n\n*Time*\n\n*Notes*\n",
+"journal.tpl-memo": "- {content}\n",
+"journal.tpl-task-after": "*Tasks*",
+"journal.tpl-files-after": "*Notes*",
+"journal.ext": ".md",
+"files.autoSave": "onWindowChange",
+----
