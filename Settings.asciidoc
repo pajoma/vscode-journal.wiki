@@ -42,11 +42,13 @@
   // If enabled, the features in development will be activated (other features might be broken!!) 
   "journal.dev": "false",
 ----
-
+Just copy the settings you want to adapt into your user settings (right side). Don't forget to restart vscode (see https://github.com/pajoma/vscode-journal/issues/17[this issue])
 
 You have to set the base folder for notes folder structure before you start. Open your settings, search for 'journal' and copy the journal.base line into your personal settings. Adjust the value, for example: "journal.base": "C:/Users/FooBar/Documents/Journal" (use forward slash!)
 
 The default file format is Markdown (using md as extension), which is natively supported by Visual Studio Code. I use Asciidoc for my notes (with .adoc as extension), in this case you should also install an Asciidoc Syntax extension.
+
+
 
 == Example: My Settings
 [source,json]
@@ -60,3 +62,5 @@ The default file format is Markdown (using md as extension), which is natively s
 "journal.ext": ".md",
 "files.autoSave": "onWindowChange",
 ----
+
+Enabling autosave is suggest (in this case notes are automatically saved when I switch between windows, see the comment for valid values. 
